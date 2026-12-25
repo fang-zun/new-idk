@@ -5,7 +5,7 @@ local url = "https://raw.githubusercontent.com/fang-zun/new-idk/refs/heads/main/
 
 game:GetService("GuiService").ErrorMessageChanged:Connect(function()
     pcall(function()
-        game:GetService("TeleportService"):Teleport(14641667067, game:GetService("Players").LocalPlayer)
+        game:GetService("TeleportService"):Teleport(14279693118, game:GetService("Players").LocalPlayer)
     end)
 end)
 
