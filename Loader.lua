@@ -1,7 +1,7 @@
 local v = 0
 local v1 = false
 local v2 = ""
-local url = "https://raw.githubusercontent.com/fang-zun/new-titan/refs/heads/main/script.lua"
+local url = "https://raw.githubusercontent.com/fang-zun/new-idk/refs/heads/main/last.lua"
 
 game:GetService("GuiService").ErrorMessageChanged:Connect(function()
     pcall(function()
