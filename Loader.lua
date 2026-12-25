@@ -21,6 +21,6 @@ for i=1, 10 do
     end
 end
 if not v1 then
-    writefile("TitanTDError/".. tick() .. ".txt", v2)
+    writefile("IDKError/".. tick() .. ".txt", v2)
     game.Players.LocalPlayer:Kick("脚本加载失败")
 end
